@@ -699,6 +699,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'assets/images/web/rooms/comfort_main.jpg',
       'assets/images/web/rooms/comfort_side.jpg',
       'assets/images/web/rooms/comfort_kitchen.jpg',
+      'assets/images/web/rooms/comfort_tv_zone.jpg',
       'assets/images/web/rooms/comfort_panorama.jpg',
       'assets/images/web/rooms/comfort_tea_desk.jpg',
       'assets/images/web/rooms/comfort_bath_v2.jpg',
