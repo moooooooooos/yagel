@@ -675,6 +675,7 @@ document.addEventListener('DOMContentLoaded', () => {
     standard_single: [
       'assets/images/web/rooms/standard_single.jpg',
       'assets/images/web/rooms/standard_single_desk.jpg',
+      'assets/images/web/rooms/standard_single_wardrobe.jpg',
       'assets/images/web/rooms/standard_bath_v2.jpg',
       'assets/images/web/rooms/standard_bath_shower_v2.jpg',
       'assets/images/web/rooms/standard_bath_mirror_v2.jpg'
@@ -716,12 +717,10 @@ document.addEventListener('DOMContentLoaded', () => {
       'assets/images/web/rooms/suite_bath.jpg'
     ],
     sauna: [
-      'assets/images/web/facilities/sauna_lounge.jpg',
       'assets/images/web/facilities/sauna_green_wall.jpg',
       'assets/images/web/facilities/sauna_steam_room_v2.jpg',
       'assets/images/web/facilities/sauna_entrance.jpg',
-      'assets/images/web/facilities/sauna_benches.jpg',
-      'assets/images/web/facilities/sauna_massage.jpg'
+      'assets/images/web/facilities/sauna_benches.jpg'
     ],
     cafe: [
       'assets/images/web/facilities/cafe_main.jpg',
